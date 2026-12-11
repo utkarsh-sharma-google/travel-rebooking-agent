@@ -1,0 +1,6 @@
+# Copy to `terraform.tfvars` (gitignored) and replace placeholder values before running terraform.
+project_id      = "your-gcp-project-id-placeholder"
+region          = "us-central1"
+service_name    = "travel-rebooking-agent"
+container_image = "us-central1-docker.pkg.dev/your-gcp-project-id-placeholder/travel-rebooking-agent/agent:latest"
+use_vertexai    = true

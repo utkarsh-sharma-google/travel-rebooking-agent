@@ -1,0 +1,181 @@
+{
+  "metadata": {
+    "dataset_type": "strictly_synthetic",
+    "notice": "All travelers, airlines, flight numbers, hotels, and confirmation codes are fictional fixtures."
+  },
+  "nearby_airports": {
+    "BOS": ["PVD", "MHT"],
+    "SFO": ["OAK", "SJC"],
+    "JFK": ["LGA", "EWR"],
+    "ORD": ["MDW"]
+  },
+  "valid_airports": ["SFO", "OAK", "SJC", "BOS", "PVD", "MHT", "JFK", "LGA", "EWR", "ORD", "MDW", "DEN", "SEA"],
+  "travelers": [
+    {
+      "traveler_id": "traveler_001",
+      "display_name": "Alex Rivera",
+      "loyalty_tier": "Gold",
+      "seat_preference": "aisle",
+      "avoid_redeye": true,
+      "max_flight_budget_usd": 600.0,
+      "dietary_preference": "vegetarian"
+    }
+  ],
+  "flights": [
+    {
+      "flight_id": "TP-402",
+      "airline": "Pacific Skyways",
+      "origin_iata": "SFO",
+      "destination_iata": "BOS",
+      "travel_date": "2026-06-15",
+      "departure_time_local": "08:15",
+      "arrival_time_local": "16:45",
+      "cabin_class": "economy",
+      "price_usd": 420.0,
+      "seats_available": 0,
+      "is_redeye": false,
+      "refundable": true,
+      "status": "canceled",
+      "disruption_reason": "Severe coastal thunderstorm ground stop at BOS",
+      "weather_waiver_active": true,
+      "waiver_eligible_cabins": ["economy"]
+    },
+    {
+      "flight_id": "TP-410",
+      "airline": "Pacific Skyways",
+      "origin_iata": "SFO",
+      "destination_iata": "BOS",
+      "travel_date": "2026-06-15",
+      "departure_time_local": "13:15",
+      "arrival_time_local": "21:45",
+      "cabin_class": "economy",
+      "price_usd": 495.0,
+      "seats_available": 6,
+      "is_redeye": false,
+      "refundable": true,
+      "status": "on_time",
+      "disruption_reason": null,
+      "weather_waiver_active": true,
+      "waiver_eligible_cabins": ["economy"]
+    },
+    {
+      "flight_id": "TP-412",
+      "airline": "Pacific Skyways",
+      "origin_iata": "SFO",
+      "destination_iata": "BOS",
+      "travel_date": "2026-06-15",
+      "departure_time_local": "11:00",
+      "arrival_time_local": "19:30",
+      "cabin_class": "premium_economy",
+      "price_usd": 605.0,
+      "seats_available": 3,
+      "is_redeye": false,
+      "refundable": false,
+      "status": "on_time",
+      "disruption_reason": null,
+      "weather_waiver_active": true,
+      "waiver_eligible_cabins": ["economy"]
+    },
+    {
+      "flight_id": "TP-418",
+      "airline": "Pacific Skyways",
+      "origin_iata": "SFO",
+      "destination_iata": "BOS",
+      "travel_date": "2026-06-15",
+      "departure_time_local": "22:45",
+      "arrival_time_local": "07:10",
+      "cabin_class": "economy",
+      "price_usd": 360.0,
+      "seats_available": 11,
+      "is_redeye": true,
+      "refundable": false,
+      "status": "on_time",
+      "disruption_reason": null,
+      "weather_waiver_active": true,
+      "waiver_eligible_cabins": ["economy"]
+    },
+    {
+      "flight_id": "TP-505",
+      "airline": "Atlantic Breeze",
+      "origin_iata": "SFO",
+      "destination_iata": "PVD",
+      "travel_date": "2026-06-15",
+      "departure_time_local": "10:30",
+      "arrival_time_local": "19:15",
+      "cabin_class": "economy",
+      "price_usd": 340.0,
+      "seats_available": 8,
+      "is_redeye": false,
+      "refundable": true,
+      "status": "on_time",
+      "disruption_reason": null,
+      "weather_waiver_active": false,
+      "waiver_eligible_cabins": []
+    },
+    {
+      "flight_id": "TP-509",
+      "airline": "Atlantic Breeze",
+      "origin_iata": "SFO",
+      "destination_iata": "MHT",
+      "travel_date": "2026-06-15",
+      "departure_time_local": "09:45",
+      "arrival_time_local": "18:50",
+      "cabin_class": "economy",
+      "price_usd": 310.0,
+      "seats_available": 5,
+      "is_redeye": false,
+      "refundable": true,
+      "status": "on_time",
+      "disruption_reason": null,
+      "weather_waiver_active": false,
+      "waiver_eligible_cabins": []
+    },
+    {
+      "flight_id": "TP-900",
+      "airline": "Pacific Skyways",
+      "origin_iata": "SFO",
+      "destination_iata": "BOS",
+      "travel_date": "2026-06-15",
+      "departure_time_local": "10:00",
+      "arrival_time_local": "18:20",
+      "cabin_class": "first_class",
+      "price_usd": 2400.0,
+      "seats_available": 2,
+      "is_redeye": false,
+      "refundable": false,
+      "status": "on_time",
+      "disruption_reason": null,
+      "weather_waiver_active": false,
+      "waiver_eligible_cabins": []
+    }
+  ],
+  "flight_bookings": [
+    {
+      "booking_id": "FLT-1001",
+      "traveler_id": "traveler_001",
+      "flight_id": "TP-402",
+      "cabin_class": "economy",
+      "original_fare_usd": 420.0,
+      "status": "disrupted",
+      "confirmation_pnr": "PNR-ORIG01"
+    }
+  ],
+  "hotel_reservations": [
+    {
+      "reservation_id": "HTL-9001",
+      "traveler_id": "traveler_001",
+      "hotel_name": "Harborview Suites Boston",
+      "city": "Boston",
+      "checkin_date": "2026-06-15",
+      "nightly_rate_usd": 290.0,
+      "standard_checkin_cutoff_local": "18:00",
+      "late_checkin_supported": true,
+      "late_checkin_max_local": "23:30",
+      "late_checkin_fee_usd": 0.0,
+      "cancellation_penalty_usd": 220.0,
+      "free_cancellation_deadline": "2026-06-14T18:00:00",
+      "status": "confirmed",
+      "late_checkin_requested_until": null
+    }
+  ]
+}

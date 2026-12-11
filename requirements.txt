@@ -1,0 +1,12 @@
+google-adk>=1.15.0
+google-genai>=1.30.0
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+structlog>=24.4.0
+opentelemetry-api>=1.27.0
+opentelemetry-sdk>=1.27.0
+opentelemetry-exporter-otlp>=1.27.0
+sqlalchemy>=2.0.35
+aiosqlite>=0.20.0
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
